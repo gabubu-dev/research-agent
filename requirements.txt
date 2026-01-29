@@ -1,0 +1,6 @@
+# Core dependencies
+aiohttp>=3.9.0
+python-dotenv>=1.0.0
+
+# Optional dependencies
+# bird-cli>=1.0.0  # For Twitter/X search - install separately: pip install bird-cli
